@@ -1,0 +1,10 @@
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+simulation/modelsim/*
+!simulation/modelsim/*.vt
+!simulation/modelsim/*.vht
+*.qws
+*.bak
+.DS_Store
